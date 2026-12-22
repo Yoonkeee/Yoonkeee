@@ -1,5 +1,6 @@
-
+# 안녕하세요, 김윤기입니다 👋
 <img src="./images/role-badges.svg" height="28" valign="middle" alt="Frontend Developer to Product Engineer" />
+<br>
 
 프론트엔드 이해도를 기반으로 백엔드, QA, 기획, 디자인까지 영역을 넓혀가는 **<ins>Product Engineer</ins>** 입니다.  
 스스로 생각하고 판단하는 능력이 중요하다고 여깁니다. AI는 많은 걸 빠르게 만들어 주지만, 선택의 이유와 근거를 더욱 중요하게 생각합니다.  
