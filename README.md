@@ -1,13 +1,17 @@
-# 안녕하세요, 김윤기입니다 👋
+
 <img src="./images/role-badges.svg" height="28" valign="middle" alt="Frontend Developer to Product Engineer" />
 
-약 4년간 프론트엔드 개발자로 일하며 웹과 모바일 프로덕트를 만들고, 팀의 생산성을 높이기 위해 스스로 문제를 정의해 해결해 왔습니다.  
-탄탄한 프론트엔드 기반 위에 AI와 하네스 활용 능력을 더하면서 직무의 한계가 사라지는 것을 경험했고,  
-이제는 프론트엔드의 경계를 넘어 백엔드, QA, 기획, 디자인까지 제품 전반을 소화하는 **<ins>Product Engineer</ins>** 를 지향합니다.
-
+프론트엔드 이해도를 기반으로 백엔드, QA, 기획, 디자인까지 영역을 넓혀가는 **<ins>Product Engineer</ins>** 입니다.  
+스스로 생각하고 판단하는 능력이 중요하다고 여깁니다. AI는 많은 걸 빠르게 만들어 주지만, 선택의 이유와 근거를 더욱 중요하게 생각합니다.  
+그래야 결과물에 책임을 질 수 있고, 잘못된 부분을 빠르게 개선할 수 있기 때문입니다.  
+<br>
+팀 내에서는 스스로 문제를 정의하고 개선책을 찾아 실행하여 팀의 생산성을 높이고 불편함을 해소했습니다.  
+나아가 현장의 어려움을 해결하기 위해 풀스택으로 만든 2개의 앱을 유료로 운영 중입니다.
 <br>
 
 > 👉 **[이력서 및 포트폴리오 보러가기](https://yoonkeee.github.io)**
+
+---
 
 ### 경력
 - **디웨일 (CLAP)** · 프론트엔드 개발자 *(2024.02 ~ 2026.11 · 2년 10개월)*
@@ -20,9 +24,10 @@
 - **오픈소스 기여** · [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent), [senpi](https://github.com/code-yeongyu/senpi), [opencodex](https://github.com/lidge-jun/opencodex), [CodexBar](https://github.com/steipete/CodexBar) 등 AI 코딩 도구 기여
 
 ### 기술 스택
-- **Frontend**: TypeScript, Next.js, React, TanStack Query, TailwindCSS, Jest, Playwright
-- **Backend · DB**: Node.js, Prisma, Python, FastAPI, PostgreSQL, MySQL, Supabase
-- **AI · Tooling**: Harness Engineering, Claude Code, Codex, Datadog, Sentry
+- **Frontend**: TypeScript, Next.js, React, TanStack Query
+- **Backend · DB**: Node.js, Prisma, PostgreSQL, MySQL, Supabase
+- **UI · Test**: TailwindCSS, Jest, Playwright
+- **AI · Tooling**: Harness Engineering, Claude Code, Datadog, Sentry
 
 ---
 
